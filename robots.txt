@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://betanido.com/sitemap.xml
